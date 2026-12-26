@@ -1,0 +1,169 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10091f">
+  <title>A Question for You ♡</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="stars" id="stars"></div>
+  <div class="glow glow-one"></div>
+  <div class="glow glow-two"></div>
+
+  <main class="app">
+    <div class="topbar">
+      <span>♡ A LITTLE SURPRISE</span>
+      <span id="pageCount">01 / 05</span>
+    </div>
+
+    <div class="slider" id="slider">
+
+      <!-- PAGE 1 -->
+      <section class="page">
+        <div class="content">
+          <div class="moon">☾</div>
+          <p class="eyebrow">A universe made for you</p>
+          <h1>In a world full of stars...</h1>
+          <p class="description">
+            Somehow, among billions of people,
+            my favorite person became you.
+          </p>
+          <div class="heart">♡</div>
+          <p class="swipe-hint">Swipe left to continue <span>→</span></p>
+        </div>
+      </section>
+
+      <!-- PAGE 2 -->
+      <section class="page">
+        <div class="content">
+          <p class="eyebrow">Something I want to tell you</p>
+          <h1>A letter for you</h1>
+          <p class="description">
+            There are things that are easier to write
+            than to say. So, I prepared something.
+          </p>
+
+          <button class="envelope" id="envelope"
+                  type="button" aria-label="Open the letter">
+            <div class="letter" id="letter">
+              <span>To my favorite person ♡</span>
+              <p>
+                You make ordinary days feel special.
+                Thank you for being part of my story.
+                I hope we keep making beautiful
+                memories together.
+              </p>
+              <span class="signature">With love ♡</span>
+            </div>
+            <div class="envelope-back"></div>
+            <div class="envelope-flap"></div>
+            <div class="envelope-front"></div>
+            <div class="envelope-heart">♥</div>
+          </button>
+
+          <p class="tap-hint" id="envelopeHint">Tap the envelope to open it</p>
+          <p class="swipe-hint">Swipe left to continue <span>→</span></p>
+        </div>
+      </section>
+
+      <!-- PAGE 3 -->
+      <section class="page">
+        <div class="content">
+          <p class="eyebrow">My favorite little things</p>
+          <h1>It's the little things...</h1>
+
+          <div class="memory-grid">
+            <div class="memory-card">
+              <span>☁️</span>
+              <h3>Your presence</h3>
+              <p>Even simple moments become special.</p>
+            </div>
+            <div class="memory-card">
+              <span>🌷</span>
+              <h3>Your kindness</h3>
+              <p>The little things you do mean a lot.</p>
+            </div>
+            <div class="memory-card">
+              <span>✨</span>
+              <h3>Our conversations</h3>
+              <p>Every little story is worth remembering.</p>
+            </div>
+            <div class="memory-card">
+              <span>💗</span>
+              <h3>Being together</h3>
+              <p>I'm grateful for every moment.</p>
+          <p class="swipe-hint">Swipe left to continue <span>→</span></p>
+        </div>
+      </section>
+
+      <!-- PAGE 4 -->
+      <section class="page">
+        <div class="content proposal">
+          <div class="proposal-icon">💍</div>
+          <p class="eyebrow">One important question...</p>
+          <h1>Will you marry me?</h1>
+          <p class="description">
+            I can't promise a perfect story,
+            but I hope we can keep writing ours
+            together, one chapter at a time.
+          </p>
+
+          <div class="choices">
+            <div class="choice-box yes-box">
+              <span class="choice-label">THE ANSWER</span>
+              <button class="yes-button" id="yesButton" type="button">
+                YES! ♡
+              </button>
+            </div>
+
+            <div class="choice-box no-box">
+              <span class="choice-label">A LITTLE CHALLENGE</span>
+              <div class="no-arena" id="noArena">
+                <button class="no-button" id="noButton" type="button">
+                  NO
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <p class="no-message" id="noMessage" aria-live="polite"></p>
+          </div>
+        </section>
+
+      <!-- PAGE 5 -->
+      <section class="page">
+        <div class="content celebration">
+          <div class="celebration-icon">💖</div>
+          <p class="eyebrow">A new chapter begins</p>
+          <h1 id="finalTitle">You made my universe brighter!</h1>
+          <p class="description" id="finalMessage">
+            Here's to more memories, laughter,
+            adventures, and beautiful moments.
+            Thank you for being part of my story. ♡
+          </p>
+          <div class="confetti-heart">♡ ✨ ♡</div>
+          <button class="restart-button" id="restartButton" type="button">
+            Start again ↻
+          </button>
+        </div>
+      </section>
+
+    </div>
+
+    <div class="bottom-bar">
+      <div class="dots" id="dots">
+        <span class="dot active"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+      <span class="bottom-note">MADE WITH ♡</span>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
